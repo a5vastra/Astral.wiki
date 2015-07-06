@@ -54,5 +54,5 @@ _Subtracts /points/ from your account, and adds /points/ to /receiver/'s._
 
 ### pointCheck
 `!pointcheck a5vastra`   
-_Asks the bot to check /toCheck/'s current points._
+_Asks the bot to check /toCheck/'s current points._   
 	^!pointcheck(| (?<toCheck>\w+))$
