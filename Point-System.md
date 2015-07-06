@@ -1,6 +1,6 @@
 ### enabledisable
-_Use this to either enable or disable the PointSystem_
 `!disable pointsystem`  
+_Use this to either enable or disable the PointSystem_  
 	^!(?<endis>enable|disable) PointSystem$
 
 ### pointAward
