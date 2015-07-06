@@ -12,6 +12,13 @@ _Enable/disable this system using a simple command._
 _Award (add) /points/ to pointAccount of /name/._
 ***
 
+### pointRemove
+	^!pointRemove (?<name>\w+) (?<points>\d+)$
+`!pointremove a5vastra 1`   
+`!pointremove jmangroup 10`   
+_Remove (subtract) /points/ from pointAccount of /name/._
+***
+
 ### pointSet
 	^!pointset (?<name>\w+) (?<points>\d+)$
 `!pointset a5vastra 1`   
