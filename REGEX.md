@@ -1,5 +1,24 @@
-#Regex How To:
+#Regex: How To Use
+___
 
+##Table of Contents:
+[Basics](https://github.com/a5vastra/Astral/wiki/REGEX#basics) 
+> [Starts With](https://github.com/a5vastra/Astral/wiki/REGEX#starts-with)  
+> [Ends With](https://github.com/a5vastra/Astral/wiki/REGEX#ends-with)  
+> [Wildcards](https://github.com/a5vastra/Astral/wiki/REGEX#wildcards)  
+> [Digits](https://github.com/a5vastra/Astral/wiki/REGEX#digits-0-1-2-3--9)  
+> [Word Letters](https://github.com/a5vastra/Astral/wiki/REGEX#word-letters-a-b-c--z---_--0-1-2--9-)  
+
+[Other Metasymbols](https://github.com/a5vastra/Astral/wiki/REGEX#other-metasymbols)  
+> [Backslash](https://github.com/a5vastra/Astral/wiki/REGEX#backslash)  
+> [Or](https://github.com/a5vastra/Astral/wiki/REGEX#pipe-or)  
+> [Groups](https://github.com/a5vastra/Astral/wiki/REGEX#groups-useful-in-conjunction-with-everything-else-semi-useless-alone)  
+> [One or More](https://github.com/a5vastra/Astral/wiki/REGEX#one-or-more-repeating)  
+> [Zero or More](https://github.com/a5vastra/Astral/wiki/REGEX#zero-or-more-repeating)
+
+___
+  
+<br><br>    
 ___
 ## Basics:
 ### Starts With:
@@ -94,6 +113,8 @@ ___
 					~2345
 ```
 ___
+  
+<br><br>    
 ___
 ## Other Metasymbols:
 	\ | ( ) + * 
