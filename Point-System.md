@@ -1,6 +1,6 @@
 ### enabledisable
-`!disable pointsystem
-!enable pointsystem`
+`!disable pointsystem`
+`!enable pointsystem`
 _Use this to either enable or disable the PointSystem_
 
 	^!(?<endis>enable|disable) PointSystem$
