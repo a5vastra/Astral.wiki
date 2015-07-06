@@ -14,7 +14,7 @@ This xml document will hold all your viewer's points, and also various settings 
 </PointSystem>
 ```
 # Settings:
-There are a couple.  
+There are a couple, you can change any of them.  
 + minimumMessagesRequired  
 + minimumMinutesRequired  
 + pointReward  
