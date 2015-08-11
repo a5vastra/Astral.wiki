@@ -1,6 +1,14 @@
 # Downloads
 Here is where you can download the latest version.  
+## August 10th 2015
+[150810](https://github.com/a5vastra/Astral/raw/master/Builds/150810.jar)   
+```
+Changes:
+  A point importer is now available for new users switching over.
 
+Couple bugfixes:
+  You can no longer infinite loop commands.  
+  Regex wasn't being input for whatever reason.  
 ## July 7th 2015
 [150707](https://github.com/a5vastra/Astral/raw/master/Builds/150707.jar)   
 ```
