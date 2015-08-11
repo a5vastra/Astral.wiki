@@ -9,7 +9,7 @@ Changes:
 Couple bugfixes:
   You can no longer infinite loop commands.  
   Regex wasn't being input for whatever reason.  
-
+```
 ## July 7th 2015
 [150707](https://github.com/a5vastra/Astral/raw/master/Builds/150707.jar)   
 ```
