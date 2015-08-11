@@ -5,6 +5,7 @@ Here is where you can download the latest version.
 ```
 Changes:
   A point importer is now available for new users switching over.
+  "!pointcheck" can now be substituted with simply "!point"
 
 Couple bugfixes:
   You can no longer infinite loop commands.  
