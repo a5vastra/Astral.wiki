@@ -1,5 +1,14 @@
 # Downloads
 Here is where you can download the latest version.  
+## August 25th 2015
+[150825](https://github.com/a5vastra/Astral/raw/master/Builds/150825.jar)   
+```
+Changes:
+  GreeterSystem is in place (needs testing), GUI shows but is not hooked up entirely.
+
+Couple bugfixes:
+  Point System Names was not working.     
+```
 ## August 10th 2015
 [150810](https://github.com/a5vastra/Astral/raw/master/Builds/150810.jar)   
 ```
