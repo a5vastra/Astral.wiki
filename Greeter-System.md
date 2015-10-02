@@ -65,9 +65,11 @@ What the key means and what the val means are different depending on if you're a
 `!greeteradd UserGroup LittleChook Mod`   
 `!greeteradd GreetingGroup Admin hello, my master`   
 `!greeteradd GreetingGroup Mod Hey man, what's up?`   
-```
 
 
 ### Remove   
-
-***
+```
+^!greeter(remove) (?<type>UserGroup|GreetingGroup) (?<key>\\w++)$
+```
+`!greeterremove UserGroup a5vAstra`   
+`!greeterremove GreetingGroup Admin`
