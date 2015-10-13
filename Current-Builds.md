@@ -1,6 +1,11 @@
 # Downloads
 Here is where you can download the latest version.  
-
+## October 12th 2015
+[151012](https://github.com/a5vastra/Astral/raw/master/Builds/151012.jar)   
+```
+Changes:
+  Raffler code added.
+```
 ## October 1st 2015
 [151001](https://github.com/a5vastra/Astral/raw/master/Builds/151001.jar)   
 ```
