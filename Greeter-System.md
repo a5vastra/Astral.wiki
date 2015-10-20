@@ -3,6 +3,7 @@
 Unfortunately this system takes some explanation, but I think you'll agree with me that this is a very nice system.
 It's broken up into two sections: **UserGroups** and **GreetingGroups**.
 Basically what you do is create a bunch of GroupIDs, and give each GroupID a Message.   
+Note that 'default' is the GreetingGroup for UserGroups who do not have GreetingGroups.
 _example:_   
 ```
 "Admin" : "Hello, master"   
