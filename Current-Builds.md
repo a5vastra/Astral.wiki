@@ -6,8 +6,9 @@ Here is where you can download the latest version.
 Changes:
   Repeat functionality added to command system.   
   You'll have to input it manually. Here's the full example command:   
-  `!commandadd <command='!facebook'/> <message='visit my facebook at example.com'/> <repeat='300'/>`   
 ```
+  `!commandadd <command='!facebook'/> <message='visit my facebook at example.com'/> <repeat='300'/>`   
+
 ## October 12th 2015
 [151012](https://github.com/a5vastra/Astral/raw/master/Builds/151012.jar)   
 ```
