@@ -3,6 +3,8 @@ Here is where you can download the latest version.
 ## November 11th 2015
 [151111](https://github.com/a5vastra/Astral/raw/master/Builds/151111.jar)   
 ```
+Note:  
+  This version isn't uploaded for some reason. Sorry, you'll have to check the previous version.
 Changes:
   Repeat functionality added to command system.   
   You'll have to input it manually. Here's the full example command:   
